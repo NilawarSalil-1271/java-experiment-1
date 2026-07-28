@@ -24,7 +24,7 @@ String name,department;
         System.out.println("Name       : " + name);
         System.out.println("Roll No    : " + rollNo);
         System.out.println("Department : " + department);
-        System.out.println("Marks      : " + marks);
+        System.out.println("Percentage : " + marks);
         System.out.println();
     }
 

@@ -10,7 +10,7 @@ class ReverseAndSum {
         while (temp > 0) {
             int digit = temp % 10;
             reverse = reverse * 10 + digit;
-            temp = temp / 10;
+            temp = temp/10;
         }
 
         // Find the sum of digits
